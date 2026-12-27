@@ -164,6 +164,8 @@ Or, without the plugin machinery, copy each skill's folder from `plugins/request
 `~/.claude/skills/` — `request-trace/SKILL.md`, `request-trace-ste/SKILL.md`, `request-trace-short/SKILL.md`, `request-trace-ste-short/SKILL.md`, `request-feature-trace/SKILL.md` and `explain-line/SKILL.md`. Personal skills are picked up at session start, with no
 install step — you just lose versioning and updates.
 
+If the skills are useful to you, a star on [the repository](https://github.com/JashIbra/request-trace) helps others find them.
+
 ## Use
 
 ```
